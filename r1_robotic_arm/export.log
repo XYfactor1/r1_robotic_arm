@@ -1,0 +1,790 @@
+2026-01-24 17:05:50,310 INFO  Logger.cs: 70 - 
+--------------------------------------------------------------------------------
+2026-01-24 17:05:50,320 INFO  Logger.cs: 71 - Logging commencing for SW2URDF exporter
+2026-01-24 17:05:50,321 INFO  Logger.cs: 73 - Commit version 1.6.0-4-g7f85cfe
+2026-01-24 17:05:50,321 INFO  Logger.cs: 74 - Build version 1.6.7995.38578
+2026-01-24 17:05:50,322 INFO  SwAddin.cs: 192 - Attempting to connect to SW
+2026-01-24 17:05:50,323 INFO  SwAddin.cs: 197 - Setting up callbacks
+2026-01-24 17:05:50,323 INFO  SwAddin.cs: 201 - Setting up command manager
+2026-01-24 17:05:50,323 INFO  SwAddin.cs: 204 - Adding command manager
+2026-01-24 17:05:50,325 INFO  SwAddin.cs: 263 - Adding Assembly export to file menu
+2026-01-24 17:05:50,325 INFO  SwAddin.cs: 272 - Adding Part export to file menu
+2026-01-24 17:05:50,326 INFO  SwAddin.cs: 210 - Adding event handlers
+2026-01-24 17:05:50,327 INFO  SwAddin.cs: 217 - Connecting plugin to SolidWorks
+2026-01-26 18:33:16,999 INFO  SwAddin.cs: 294 - Assembly export called for file r1吸矿机械臂.SLDASM
+2026-01-26 18:33:17,001 INFO  SwAddin.cs: 299 - Save is required
+2026-01-26 18:33:17,001 INFO  SwAddin.cs: 313 - Saving assembly
+2026-01-26 18:33:18,177 INFO  SwAddin.cs: 316 - Opening property manager
+2026-01-26 18:33:18,191 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from r1吸矿机械臂.SLDASM
+2026-01-26 18:33:18,198 INFO  ExportHelperExtension.cs: 1136 - Found 593 in r1吸矿机械臂.SLDASM
+2026-01-26 18:33:18,381 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in r1吸矿机械臂.SLDASM
+2026-01-26 18:33:18,382 INFO  ExportHelperExtension.cs: 1148 - Proceeding through assembly components
+2026-01-26 18:33:18,384 INFO  ExportHelperExtension.cs: 1160 - 132 components to check
+2026-01-26 18:33:18,385 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 连杆从动-1
+2026-01-26 18:33:18,386 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 连杆从动-1
+2026-01-26 18:33:18,395 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 连杆从动-1
+2026-01-26 18:33:18,396 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 总承重轴承外圈固定-6
+2026-01-26 18:33:18,396 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 总承重轴承外圈固定-6
+2026-01-26 18:33:18,405 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 总承重轴承外圈固定-6
+2026-01-26 18:33:18,406 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from M3-8-H8-22六面螺母-3
+2026-01-26 18:33:18,406 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-3
+2026-01-26 18:33:18,415 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in M3-8-H8-22六面螺母-3
+2026-01-26 18:33:18,416 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 连杆限位1-1
+2026-01-26 18:33:18,416 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 连杆限位1-1
+2026-01-26 18:33:18,426 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 连杆限位1-1
+2026-01-26 18:33:18,427 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 连杆限位2-1
+2026-01-26 18:33:18,428 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 连杆限位2-1
+2026-01-26 18:33:18,437 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 连杆限位2-1
+2026-01-26 18:33:18,437 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 8-12-3.5法兰轴承-4
+2026-01-26 18:33:18,438 INFO  ExportHelperExtension.cs: 1136 - Found 31 in 8-12-3.5法兰轴承-4
+2026-01-26 18:33:18,447 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 8-12-3.5法兰轴承-4
+2026-01-26 18:33:18,448 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 4-8-80铝柱-1
+2026-01-26 18:33:18,448 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 4-8-80铝柱-1
+2026-01-26 18:33:18,457 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 4-8-80铝柱-1
+2026-01-26 18:33:18,458 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 8-12-3.5法兰轴承-7
+2026-01-26 18:33:18,458 INFO  ExportHelperExtension.cs: 1136 - Found 31 in 8-12-3.5法兰轴承-7
+2026-01-26 18:33:18,459 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 8-12-3.5法兰轴承-7
+2026-01-26 18:33:18,459 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 8-12-3.5法兰轴承-5
+2026-01-26 18:33:18,459 INFO  ExportHelperExtension.cs: 1136 - Found 31 in 8-12-3.5法兰轴承-5
+2026-01-26 18:33:18,459 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 8-12-3.5法兰轴承-5
+2026-01-26 18:33:18,460 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 8-12-3.5法兰轴承-6
+2026-01-26 18:33:18,460 INFO  ExportHelperExtension.cs: 1136 - Found 31 in 8-12-3.5法兰轴承-6
+2026-01-26 18:33:18,460 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 8-12-3.5法兰轴承-6
+2026-01-26 18:33:18,460 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 8-12-3.5法兰轴承-8
+2026-01-26 18:33:18,461 INFO  ExportHelperExtension.cs: 1136 - Found 31 in 8-12-3.5法兰轴承-8
+2026-01-26 18:33:18,461 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 8-12-3.5法兰轴承-8
+2026-01-26 18:33:18,461 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from M3-8-H8-22六面螺母-1
+2026-01-26 18:33:18,461 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-1
+2026-01-26 18:33:18,462 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in M3-8-H8-22六面螺母-1
+2026-01-26 18:33:18,462 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from M3-8-H8-22六面螺母-2
+2026-01-26 18:33:18,462 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-2
+2026-01-26 18:33:18,462 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in M3-8-H8-22六面螺母-2
+2026-01-26 18:33:18,463 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from M3-20-H8-40-1
+2026-01-26 18:33:18,463 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-20-H8-40-1
+2026-01-26 18:33:18,473 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in M3-20-H8-40-1
+2026-01-26 18:33:18,473 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from M3-8-H8-22六面螺母-4
+2026-01-26 18:33:18,473 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-4
+2026-01-26 18:33:18,474 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in M3-8-H8-22六面螺母-4
+2026-01-26 18:33:18,474 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 二级小臂转换-1
+2026-01-26 18:33:18,475 INFO  ExportHelperExtension.cs: 1136 - Found 30 in 二级小臂转换-1
+2026-01-26 18:33:18,485 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 二级小臂转换-1
+2026-01-26 18:33:18,486 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 二级小臂1-1
+2026-01-26 18:33:18,486 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 二级小臂1-1
+2026-01-26 18:33:18,497 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 二级小臂1-1
+2026-01-26 18:33:18,497 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from M3-8-H8-22六面螺母-12
+2026-01-26 18:33:18,497 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-12
+2026-01-26 18:33:18,498 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in M3-8-H8-22六面螺母-12
+2026-01-26 18:33:18,498 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from M3-20-H8-40-7
+2026-01-26 18:33:18,498 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-20-H8-40-7
+2026-01-26 18:33:18,498 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in M3-20-H8-40-7
+2026-01-26 18:33:18,498 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from M3-20-H8-40-9
+2026-01-26 18:33:18,498 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-20-H8-40-9
+2026-01-26 18:33:18,500 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in M3-20-H8-40-9
+2026-01-26 18:33:18,507 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 大臂盖板1-2
+2026-01-26 18:33:18,507 INFO  ExportHelperExtension.cs: 1136 - Found 30 in 大臂盖板1-2
+2026-01-26 18:33:18,517 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 大臂盖板1-2
+2026-01-26 18:33:18,518 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from M3-8-H8-22六面螺母-14
+2026-01-26 18:33:18,519 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-14
+2026-01-26 18:33:18,530 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in M3-8-H8-22六面螺母-14
+2026-01-26 18:33:18,530 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from M3-20-H8-40-5
+2026-01-26 18:33:18,531 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-20-H8-40-5
+2026-01-26 18:33:18,531 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in M3-20-H8-40-5
+2026-01-26 18:33:18,531 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from M3-8-H8-22六面螺母-9
+2026-01-26 18:33:18,531 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-9
+2026-01-26 18:33:18,532 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in M3-8-H8-22六面螺母-9
+2026-01-26 18:33:18,532 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from M3-20-H8-40-3
+2026-01-26 18:33:18,532 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-20-H8-40-3
+2026-01-26 18:33:18,532 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in M3-20-H8-40-3
+2026-01-26 18:33:18,532 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from M3-20-H8-40-6
+2026-01-26 18:33:18,533 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-20-H8-40-6
+2026-01-26 18:33:18,533 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in M3-20-H8-40-6
+2026-01-26 18:33:18,533 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 二级小臂2-1
+2026-01-26 18:33:18,534 INFO  ExportHelperExtension.cs: 1136 - Found 30 in 二级小臂2-1
+2026-01-26 18:33:18,545 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 二级小臂2-1
+2026-01-26 18:33:18,545 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from M3-8-H8-22六面螺母-11
+2026-01-26 18:33:18,546 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-11
+2026-01-26 18:33:18,546 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in M3-8-H8-22六面螺母-11
+2026-01-26 18:33:18,546 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from M3-8-H8-22六面螺母-10
+2026-01-26 18:33:18,546 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-10
+2026-01-26 18:33:18,547 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in M3-8-H8-22六面螺母-10
+2026-01-26 18:33:18,547 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from M3-20-H8-40-4
+2026-01-26 18:33:18,547 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-20-H8-40-4
+2026-01-26 18:33:18,547 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in M3-20-H8-40-4
+2026-01-26 18:33:18,548 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 大臂盖板1-1
+2026-01-26 18:33:18,548 INFO  ExportHelperExtension.cs: 1136 - Found 30 in 大臂盖板1-1
+2026-01-26 18:33:18,548 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 大臂盖板1-1
+2026-01-26 18:33:18,548 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from M3-20-H8-40-10
+2026-01-26 18:33:18,548 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-20-H8-40-10
+2026-01-26 18:33:18,549 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in M3-20-H8-40-10
+2026-01-26 18:33:18,549 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from M3-8-H8-22六面螺母-13
+2026-01-26 18:33:18,549 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-13
+2026-01-26 18:33:18,549 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in M3-8-H8-22六面螺母-13
+2026-01-26 18:33:18,550 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 大臂盖板2-1
+2026-01-26 18:33:18,550 INFO  ExportHelperExtension.cs: 1136 - Found 30 in 大臂盖板2-1
+2026-01-26 18:33:18,562 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 大臂盖板2-1
+2026-01-26 18:33:18,563 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from M3-8-H8-22六面螺母-25
+2026-01-26 18:33:18,563 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-25
+2026-01-26 18:33:18,563 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in M3-8-H8-22六面螺母-25
+2026-01-26 18:33:18,563 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from M3-8-H8-22六面螺母-20
+2026-01-26 18:33:18,564 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-20
+2026-01-26 18:33:18,564 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in M3-8-H8-22六面螺母-20
+2026-01-26 18:33:18,564 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from M3-8-H8-22六面螺母-21
+2026-01-26 18:33:18,564 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-21
+2026-01-26 18:33:18,564 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in M3-8-H8-22六面螺母-21
+2026-01-26 18:33:18,565 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from M3-8-H8-22六面螺母-16
+2026-01-26 18:33:18,565 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-16
+2026-01-26 18:33:18,565 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in M3-8-H8-22六面螺母-16
+2026-01-26 18:33:18,565 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from M3-8-H8-22六面螺母-23
+2026-01-26 18:33:18,565 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-23
+2026-01-26 18:33:18,566 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in M3-8-H8-22六面螺母-23
+2026-01-26 18:33:18,566 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from M3-8-H8-22六面螺母-24
+2026-01-26 18:33:18,566 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-24
+2026-01-26 18:33:18,566 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in M3-8-H8-22六面螺母-24
+2026-01-26 18:33:18,566 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from M3-8-H8-22六面螺母-17
+2026-01-26 18:33:18,567 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-17
+2026-01-26 18:33:18,567 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in M3-8-H8-22六面螺母-17
+2026-01-26 18:33:18,567 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from M3-8-H8-22六面螺母-18
+2026-01-26 18:33:18,567 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-18
+2026-01-26 18:33:18,567 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in M3-8-H8-22六面螺母-18
+2026-01-26 18:33:18,568 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from M3-8-H8-22六面螺母-19
+2026-01-26 18:33:18,568 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-19
+2026-01-26 18:33:18,568 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in M3-8-H8-22六面螺母-19
+2026-01-26 18:33:18,568 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 小臂盖板1-1
+2026-01-26 18:33:18,569 INFO  ExportHelperExtension.cs: 1136 - Found 30 in 小臂盖板1-1
+2026-01-26 18:33:18,581 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 小臂盖板1-1
+2026-01-26 18:33:18,581 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from M3-8-H8-22六面螺母-15
+2026-01-26 18:33:18,582 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-15
+2026-01-26 18:33:18,582 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in M3-8-H8-22六面螺母-15
+2026-01-26 18:33:18,582 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from M3-8-H8-22六面螺母-22
+2026-01-26 18:33:18,582 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-22
+2026-01-26 18:33:18,583 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in M3-8-H8-22六面螺母-22
+2026-01-26 18:33:18,583 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from M3-8-H8-22六面螺母-26
+2026-01-26 18:33:18,583 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-26
+2026-01-26 18:33:18,583 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in M3-8-H8-22六面螺母-26
+2026-01-26 18:33:18,584 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from M3-8-H8-22六面螺母-28
+2026-01-26 18:33:18,584 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-28
+2026-01-26 18:33:18,584 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in M3-8-H8-22六面螺母-28
+2026-01-26 18:33:18,585 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 大yaw下固定-1
+2026-01-26 18:33:18,585 INFO  ExportHelperExtension.cs: 1136 - Found 30 in 大yaw下固定-1
+2026-01-26 18:33:18,596 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 大yaw下固定-1
+2026-01-26 18:33:18,597 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 大yaw上固定-1
+2026-01-26 18:33:18,598 INFO  ExportHelperExtension.cs: 1136 - Found 31 in 大yaw上固定-1
+2026-01-26 18:33:18,610 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 大yaw上固定-1
+2026-01-26 18:33:18,611 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from M3-8-H8-22六面螺母-27
+2026-01-26 18:33:18,611 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-27
+2026-01-26 18:33:18,611 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in M3-8-H8-22六面螺母-27
+2026-01-26 18:33:18,611 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from M3-8-H8-22六面螺母-31
+2026-01-26 18:33:18,612 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-31
+2026-01-26 18:33:18,612 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in M3-8-H8-22六面螺母-31
+2026-01-26 18:33:18,612 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from M3-8-H8-22六面螺母-32
+2026-01-26 18:33:18,612 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-32
+2026-01-26 18:33:18,613 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in M3-8-H8-22六面螺母-32
+2026-01-26 18:33:18,613 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 二级小臂盖板-1
+2026-01-26 18:33:18,613 INFO  ExportHelperExtension.cs: 1136 - Found 30 in 二级小臂盖板-1
+2026-01-26 18:33:18,625 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 二级小臂盖板-1
+2026-01-26 18:33:18,625 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from M3-8-H8-22六面螺母-30
+2026-01-26 18:33:18,625 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-30
+2026-01-26 18:33:18,626 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in M3-8-H8-22六面螺母-30
+2026-01-26 18:33:18,626 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 二级小臂盖板-2
+2026-01-26 18:33:18,626 INFO  ExportHelperExtension.cs: 1136 - Found 30 in 二级小臂盖板-2
+2026-01-26 18:33:18,626 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 二级小臂盖板-2
+2026-01-26 18:33:18,627 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from M3-8-H8-22六面螺母-29
+2026-01-26 18:33:18,627 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-29
+2026-01-26 18:33:18,627 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in M3-8-H8-22六面螺母-29
+2026-01-26 18:33:18,628 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 大yaw外圈打印件-1
+2026-01-26 18:33:18,628 INFO  ExportHelperExtension.cs: 1136 - Found 33 in 大yaw外圈打印件-1
+2026-01-26 18:33:18,642 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 大yaw外圈打印件-1
+2026-01-26 18:33:18,643 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from M3-8-H8-22六面螺母-33
+2026-01-26 18:33:18,643 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-33
+2026-01-26 18:33:18,643 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in M3-8-H8-22六面螺母-33
+2026-01-26 18:33:18,643 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from M3-20-H8-40-13
+2026-01-26 18:33:18,644 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-20-H8-40-13
+2026-01-26 18:33:18,644 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in M3-20-H8-40-13
+2026-01-26 18:33:18,644 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from yaw上盖板-1
+2026-01-26 18:33:18,645 INFO  ExportHelperExtension.cs: 1136 - Found 29 in yaw上盖板-1
+2026-01-26 18:33:18,655 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in yaw上盖板-1
+2026-01-26 18:33:18,655 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from M3-20-H8-40-12
+2026-01-26 18:33:18,655 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-20-H8-40-12
+2026-01-26 18:33:18,655 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in M3-20-H8-40-12
+2026-01-26 18:33:18,656 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from M3-20-H8-40-14
+2026-01-26 18:33:18,656 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-20-H8-40-14
+2026-01-26 18:33:18,656 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in M3-20-H8-40-14
+2026-01-26 18:33:18,656 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from M3-20-H8-40-15
+2026-01-26 18:33:18,657 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-20-H8-40-15
+2026-01-26 18:33:18,657 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in M3-20-H8-40-15
+2026-01-26 18:33:18,657 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from YAW输出轴垫高-1
+2026-01-26 18:33:18,658 INFO  ExportHelperExtension.cs: 1136 - Found 29 in YAW输出轴垫高-1
+2026-01-26 18:33:18,668 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in YAW输出轴垫高-1
+2026-01-26 18:33:18,668 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 小臂盖板3-1
+2026-01-26 18:33:18,669 INFO  ExportHelperExtension.cs: 1136 - Found 30 in 小臂盖板3-1
+2026-01-26 18:33:18,681 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 小臂盖板3-1
+2026-01-26 18:33:18,681 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from yaw电机外裹-1
+2026-01-26 18:33:18,682 INFO  ExportHelperExtension.cs: 1136 - Found 43 in yaw电机外裹-1
+2026-01-26 18:33:18,697 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in yaw电机外裹-1
+2026-01-26 18:33:18,698 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 二关节限位-1
+2026-01-26 18:33:18,698 INFO  ExportHelperExtension.cs: 1136 - Found 30 in 二关节限位-1
+2026-01-26 18:33:18,708 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 二关节限位-1
+2026-01-26 18:33:18,709 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from r‘1机械臂连接底盘抬高铝管-1
+2026-01-26 18:33:18,709 INFO  ExportHelperExtension.cs: 1136 - Found 31 in r‘1机械臂连接底盘抬高铝管-1
+2026-01-26 18:33:18,721 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in r‘1机械臂连接底盘抬高铝管-1
+2026-01-26 18:33:18,721 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from r‘1机械臂连接底盘抬高铝管-4
+2026-01-26 18:33:18,721 INFO  ExportHelperExtension.cs: 1136 - Found 31 in r‘1机械臂连接底盘抬高铝管-4
+2026-01-26 18:33:18,721 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in r‘1机械臂连接底盘抬高铝管-4
+2026-01-26 18:33:18,722 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from yaw电机下盖板-1
+2026-01-26 18:33:18,722 INFO  ExportHelperExtension.cs: 1136 - Found 29 in yaw电机下盖板-1
+2026-01-26 18:33:18,733 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in yaw电机下盖板-1
+2026-01-26 18:33:18,733 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from r‘1机械臂连接底盘抬高铝管-2
+2026-01-26 18:33:18,734 INFO  ExportHelperExtension.cs: 1136 - Found 31 in r‘1机械臂连接底盘抬高铝管-2
+2026-01-26 18:33:18,734 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in r‘1机械臂连接底盘抬高铝管-2
+2026-01-26 18:33:18,734 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from r‘1机械臂连接底盘 连接件1-1
+2026-01-26 18:33:18,735 INFO  ExportHelperExtension.cs: 1136 - Found 30 in r‘1机械臂连接底盘 连接件1-1
+2026-01-26 18:33:18,747 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in r‘1机械臂连接底盘 连接件1-1
+2026-01-26 18:33:18,756 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 贺致博-1
+2026-01-26 18:33:18,757 INFO  ExportHelperExtension.cs: 1136 - Found 43 in 贺致博-1
+2026-01-26 18:33:18,773 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 贺致博-1
+2026-01-26 18:33:18,774 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from r‘1机械臂连接底盘纵铝管-2
+2026-01-26 18:33:18,774 INFO  ExportHelperExtension.cs: 1136 - Found 31 in r‘1机械臂连接底盘纵铝管-2
+2026-01-26 18:33:18,785 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in r‘1机械臂连接底盘纵铝管-2
+2026-01-26 18:33:18,785 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 连接大底板-1
+2026-01-26 18:33:18,786 INFO  ExportHelperExtension.cs: 1136 - Found 30 in 连接大底板-1
+2026-01-26 18:33:18,798 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 连接大底板-1
+2026-01-26 18:33:18,798 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from r‘1机械臂连接底盘纵铝管-1
+2026-01-26 18:33:18,799 INFO  ExportHelperExtension.cs: 1136 - Found 31 in r‘1机械臂连接底盘纵铝管-1
+2026-01-26 18:33:18,799 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in r‘1机械臂连接底盘纵铝管-1
+2026-01-26 18:33:18,799 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from r‘1机械臂连接底盘横铝管-1
+2026-01-26 18:33:18,800 INFO  ExportHelperExtension.cs: 1136 - Found 33 in r‘1机械臂连接底盘横铝管-1
+2026-01-26 18:33:18,812 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in r‘1机械臂连接底盘横铝管-1
+2026-01-26 18:33:18,812 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from M3-8-H8-22六面螺母-34
+2026-01-26 18:33:18,813 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-34
+2026-01-26 18:33:18,823 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in M3-8-H8-22六面螺母-34
+2026-01-26 18:33:18,823 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from r‘1机械臂连接底盘横铝管-2
+2026-01-26 18:33:18,825 INFO  ExportHelperExtension.cs: 1136 - Found 33 in r‘1机械臂连接底盘横铝管-2
+2026-01-26 18:33:18,825 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in r‘1机械臂连接底盘横铝管-2
+2026-01-26 18:33:18,825 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from r‘1机械臂连接底盘抬高铝管-3
+2026-01-26 18:33:18,826 INFO  ExportHelperExtension.cs: 1136 - Found 31 in r‘1机械臂连接底盘抬高铝管-3
+2026-01-26 18:33:18,835 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in r‘1机械臂连接底盘抬高铝管-3
+2026-01-26 18:33:18,835 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from r‘1机械臂连接底盘 连接件1-2
+2026-01-26 18:33:18,836 INFO  ExportHelperExtension.cs: 1136 - Found 30 in r‘1机械臂连接底盘 连接件1-2
+2026-01-26 18:33:18,836 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in r‘1机械臂连接底盘 连接件1-2
+2026-01-26 18:33:18,836 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from r‘1机械臂连接底盘 连接件1-3
+2026-01-26 18:33:18,836 INFO  ExportHelperExtension.cs: 1136 - Found 30 in r‘1机械臂连接底盘 连接件1-3
+2026-01-26 18:33:18,836 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in r‘1机械臂连接底盘 连接件1-3
+2026-01-26 18:33:18,837 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from r‘1机械臂连接底盘 连接件1-4
+2026-01-26 18:33:18,837 INFO  ExportHelperExtension.cs: 1136 - Found 30 in r‘1机械臂连接底盘 连接件1-4
+2026-01-26 18:33:18,837 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in r‘1机械臂连接底盘 连接件1-4
+2026-01-26 18:33:18,837 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 末端_连电机铝件-1
+2026-01-26 18:33:18,838 INFO  ExportHelperExtension.cs: 1136 - Found 35 in 末端_连电机铝件-1
+2026-01-26 18:33:18,848 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 末端_连电机铝件-1
+2026-01-26 18:33:18,848 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 末端_吸盘座铝件-1
+2026-01-26 18:33:18,849 INFO  ExportHelperExtension.cs: 1136 - Found 33 in 末端_吸盘座铝件-1
+2026-01-26 18:33:18,861 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 末端_吸盘座铝件-1
+2026-01-26 18:33:18,861 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 末端_吸盘座打印件-1
+2026-01-26 18:33:18,862 INFO  ExportHelperExtension.cs: 1136 - Found 48 in 末端_吸盘座打印件-1
+2026-01-26 18:33:18,877 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 末端_吸盘座打印件-1
+2026-01-26 18:33:18,878 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 40- 60-5推力滚针-1
+2026-01-26 18:33:18,878 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 40- 60-5推力滚针-1
+2026-01-26 18:33:18,888 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 40- 60-5推力滚针-1
+2026-01-26 18:33:18,888 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 大臂输出轴垫片-1
+2026-01-26 18:33:18,889 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 大臂输出轴垫片-1
+2026-01-26 18:33:18,897 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 大臂输出轴垫片-1
+2026-01-26 18:33:18,898 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 6816zz-1
+2026-01-26 18:33:18,899 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 6816zz-1
+2026-01-26 18:33:18,908 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 6816zz-1
+2026-01-26 18:33:18,908 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 底8009固定前板-1
+2026-01-26 18:33:18,909 INFO  ExportHelperExtension.cs: 1136 - Found 31 in 底8009固定前板-1
+2026-01-26 18:33:18,918 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 底8009固定前板-1
+2026-01-26 18:33:18,919 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 大臂输出轴侧-1
+2026-01-26 18:33:18,919 INFO  ExportHelperExtension.cs: 1136 - Found 30 in 大臂输出轴侧-1
+2026-01-26 18:33:18,929 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 大臂输出轴侧-1
+2026-01-26 18:33:18,930 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 8009-RAU_5005_-1
+2026-01-26 18:33:18,930 INFO  ExportHelperExtension.cs: 1136 - Found 24 in 8009-RAU_5005_-1
+2026-01-26 18:33:18,937 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 8009-RAU_5005_-1
+2026-01-26 18:33:18,937 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 总承重轴承外圈固定-1
+2026-01-26 18:33:18,939 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 总承重轴承外圈固定-1
+2026-01-26 18:33:18,948 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 总承重轴承外圈固定-1
+2026-01-26 18:33:18,948 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 4-8-50铝柱-7
+2026-01-26 18:33:18,949 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 4-8-50铝柱-7
+2026-01-26 18:33:18,958 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 4-8-50铝柱-7
+2026-01-26 18:33:18,958 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 4-8-50铝柱-1
+2026-01-26 18:33:18,959 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 4-8-50铝柱-1
+2026-01-26 18:33:18,959 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 4-8-50铝柱-1
+2026-01-26 18:33:18,959 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 大臂承重轴侧-1
+2026-01-26 18:33:18,960 INFO  ExportHelperExtension.cs: 1136 - Found 30 in 大臂承重轴侧-1
+2026-01-26 18:33:18,970 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 大臂承重轴侧-1
+2026-01-26 18:33:18,970 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 4-8-50铝柱-2
+2026-01-26 18:33:18,971 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 4-8-50铝柱-2
+2026-01-26 18:33:18,971 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 4-8-50铝柱-2
+2026-01-26 18:33:18,971 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 4-8-50铝柱-3
+2026-01-26 18:33:18,971 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 4-8-50铝柱-3
+2026-01-26 18:33:18,972 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 4-8-50铝柱-3
+2026-01-26 18:33:18,972 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 4-8-50铝柱-4
+2026-01-26 18:33:18,972 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 4-8-50铝柱-4
+2026-01-26 18:33:18,972 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 4-8-50铝柱-4
+2026-01-26 18:33:18,972 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 4-8-50铝柱-5
+2026-01-26 18:33:18,973 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 4-8-50铝柱-5
+2026-01-26 18:33:18,973 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 4-8-50铝柱-5
+2026-01-26 18:33:18,973 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 35-44-5薄壁-1
+2026-01-26 18:33:18,974 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 35-44-5薄壁-1
+2026-01-26 18:33:18,985 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 35-44-5薄壁-1
+2026-01-26 18:33:18,986 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 总承重轴中板-1
+2026-01-26 18:33:18,987 INFO  ExportHelperExtension.cs: 1136 - Found 31 in 总承重轴中板-1
+2026-01-26 18:33:18,999 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 总承重轴中板-1
+2026-01-26 18:33:18,999 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 4-8-50铝柱-6
+2026-01-26 18:33:19,000 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 4-8-50铝柱-6
+2026-01-26 18:33:19,000 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 4-8-50铝柱-6
+2026-01-26 18:33:19,000 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 大臂总承重轴-1
+2026-01-26 18:33:19,001 INFO  ExportHelperExtension.cs: 1136 - Found 33 in 大臂总承重轴-1
+2026-01-26 18:33:19,013 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 大臂总承重轴-1
+2026-01-26 18:33:19,014 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 总承重轴承内圈固定-1
+2026-01-26 18:33:19,014 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 总承重轴承内圈固定-1
+2026-01-26 18:33:19,024 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 总承重轴承内圈固定-1
+2026-01-26 18:33:19,024 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 总承重轴承外圈固定-2
+2026-01-26 18:33:19,024 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 总承重轴承外圈固定-2
+2026-01-26 18:33:19,025 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 总承重轴承外圈固定-2
+2026-01-26 18:33:19,025 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 4-8-50铝柱-8
+2026-01-26 18:33:19,025 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 4-8-50铝柱-8
+2026-01-26 18:33:19,025 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 4-8-50铝柱-8
+2026-01-26 18:33:19,026 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 35-44-5薄壁-2
+2026-01-26 18:33:19,026 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 35-44-5薄壁-2
+2026-01-26 18:33:19,026 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 35-44-5薄壁-2
+2026-01-26 18:33:19,026 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 4-8-50铝柱-9
+2026-01-26 18:33:19,027 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 4-8-50铝柱-9
+2026-01-26 18:33:19,027 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 4-8-50铝柱-9
+2026-01-26 18:33:19,027 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 4-8-50铝柱-10
+2026-01-26 18:33:19,027 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 4-8-50铝柱-10
+2026-01-26 18:33:19,027 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 4-8-50铝柱-10
+2026-01-26 18:33:19,028 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 总承重轴承外圈固定-4
+2026-01-26 18:33:19,028 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 总承重轴承外圈固定-4
+2026-01-26 18:33:19,028 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 总承重轴承外圈固定-4
+2026-01-26 18:33:19,028 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 35-44-5薄壁-3
+2026-01-26 18:33:19,029 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 35-44-5薄壁-3
+2026-01-26 18:33:19,029 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 35-44-5薄壁-3
+2026-01-26 18:33:19,029 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 4-8-50铝柱-11
+2026-01-26 18:33:19,029 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 4-8-50铝柱-11
+2026-01-26 18:33:19,029 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 4-8-50铝柱-11
+2026-01-26 18:33:19,030 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from dm_4340__-2
+2026-01-26 18:33:19,030 INFO  ExportHelperExtension.cs: 1136 - Found 24 in dm_4340__-2
+2026-01-26 18:33:19,038 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in dm_4340__-2
+2026-01-26 18:33:19,038 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 4-8-50铝柱-12
+2026-01-26 18:33:19,038 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 4-8-50铝柱-12
+2026-01-26 18:33:19,038 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 4-8-50铝柱-12
+2026-01-26 18:33:19,039 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 小臂承重轴-1
+2026-01-26 18:33:19,039 INFO  ExportHelperExtension.cs: 1136 - Found 33 in 小臂承重轴-1
+2026-01-26 18:33:19,049 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 小臂承重轴-1
+2026-01-26 18:33:19,049 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 连杆小臂1-1
+2026-01-26 18:33:19,050 INFO  ExportHelperExtension.cs: 1136 - Found 30 in 连杆小臂1-1
+2026-01-26 18:33:19,059 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 连杆小臂1-1
+2026-01-26 18:33:19,059 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 总承重轴承内圈固定-3
+2026-01-26 18:33:19,059 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 总承重轴承内圈固定-3
+2026-01-26 18:33:19,059 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 总承重轴承内圈固定-3
+2026-01-26 18:33:19,060 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 总承重轴承内圈固定-2
+2026-01-26 18:33:19,060 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 总承重轴承内圈固定-2
+2026-01-26 18:33:19,060 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 总承重轴承内圈固定-2
+2026-01-26 18:33:19,060 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 总承重轴承外圈固定-3
+2026-01-26 18:33:19,061 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 总承重轴承外圈固定-3
+2026-01-26 18:33:19,061 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 总承重轴承外圈固定-3
+2026-01-26 18:33:19,061 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 小臂承重轴-2
+2026-01-26 18:33:19,061 INFO  ExportHelperExtension.cs: 1136 - Found 33 in 小臂承重轴-2
+2026-01-26 18:33:19,062 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 小臂承重轴-2
+2026-01-26 18:33:19,062 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 连杆小臂2-1
+2026-01-26 18:33:19,062 INFO  ExportHelperExtension.cs: 1136 - Found 30 in 连杆小臂2-1
+2026-01-26 18:33:19,071 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 连杆小臂2-1
+2026-01-26 18:33:19,072 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 总承重轴承外圈固定-5
+2026-01-26 18:33:19,072 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 总承重轴承外圈固定-5
+2026-01-26 18:33:19,072 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 总承重轴承外圈固定-5
+2026-01-26 18:33:19,073 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 连杆主动-1
+2026-01-26 18:33:19,073 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 连杆主动-1
+2026-01-26 18:33:19,082 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 连杆主动-1
+2026-01-26 18:33:19,083 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from 8-12-3.5法兰轴承-3
+2026-01-26 18:33:19,083 INFO  ExportHelperExtension.cs: 1136 - Found 31 in 8-12-3.5法兰轴承-3
+2026-01-26 18:33:19,093 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in 8-12-3.5法兰轴承-3
+2026-01-26 18:33:19,095 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from r1吸矿机械臂.SLDASM
+2026-01-26 18:33:19,096 INFO  ExportHelperExtension.cs: 1136 - Found 593 in r1吸矿机械臂.SLDASM
+2026-01-26 18:33:19,098 INFO  ExportHelperExtension.cs: 1145 - Found 4 features of type [RefAxis] in r1吸矿机械臂.SLDASM
+2026-01-26 18:33:19,098 INFO  ExportHelperExtension.cs: 1148 - Proceeding through assembly components
+2026-01-26 18:33:19,099 INFO  ExportHelperExtension.cs: 1160 - 132 components to check
+2026-01-26 18:33:19,100 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 连杆从动-1
+2026-01-26 18:33:19,100 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 连杆从动-1
+2026-01-26 18:33:19,110 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 连杆从动-1
+2026-01-26 18:33:19,110 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 总承重轴承外圈固定-6
+2026-01-26 18:33:19,111 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 总承重轴承外圈固定-6
+2026-01-26 18:33:19,120 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 总承重轴承外圈固定-6
+2026-01-26 18:33:19,121 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from M3-8-H8-22六面螺母-3
+2026-01-26 18:33:19,121 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-3
+2026-01-26 18:33:19,131 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in M3-8-H8-22六面螺母-3
+2026-01-26 18:33:19,131 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 连杆限位1-1
+2026-01-26 18:33:19,131 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 连杆限位1-1
+2026-01-26 18:33:19,140 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 连杆限位1-1
+2026-01-26 18:33:19,141 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 连杆限位2-1
+2026-01-26 18:33:19,141 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 连杆限位2-1
+2026-01-26 18:33:19,150 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 连杆限位2-1
+2026-01-26 18:33:19,150 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 8-12-3.5法兰轴承-4
+2026-01-26 18:33:19,150 INFO  ExportHelperExtension.cs: 1136 - Found 31 in 8-12-3.5法兰轴承-4
+2026-01-26 18:33:19,150 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 8-12-3.5法兰轴承-4
+2026-01-26 18:33:19,151 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 4-8-80铝柱-1
+2026-01-26 18:33:19,151 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 4-8-80铝柱-1
+2026-01-26 18:33:19,160 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 4-8-80铝柱-1
+2026-01-26 18:33:19,160 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 8-12-3.5法兰轴承-7
+2026-01-26 18:33:19,160 INFO  ExportHelperExtension.cs: 1136 - Found 31 in 8-12-3.5法兰轴承-7
+2026-01-26 18:33:19,161 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 8-12-3.5法兰轴承-7
+2026-01-26 18:33:19,161 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 8-12-3.5法兰轴承-5
+2026-01-26 18:33:19,161 INFO  ExportHelperExtension.cs: 1136 - Found 31 in 8-12-3.5法兰轴承-5
+2026-01-26 18:33:19,161 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 8-12-3.5法兰轴承-5
+2026-01-26 18:33:19,161 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 8-12-3.5法兰轴承-6
+2026-01-26 18:33:19,161 INFO  ExportHelperExtension.cs: 1136 - Found 31 in 8-12-3.5法兰轴承-6
+2026-01-26 18:33:19,163 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 8-12-3.5法兰轴承-6
+2026-01-26 18:33:19,163 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 8-12-3.5法兰轴承-8
+2026-01-26 18:33:19,163 INFO  ExportHelperExtension.cs: 1136 - Found 31 in 8-12-3.5法兰轴承-8
+2026-01-26 18:33:19,163 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 8-12-3.5法兰轴承-8
+2026-01-26 18:33:19,163 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from M3-8-H8-22六面螺母-1
+2026-01-26 18:33:19,164 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-1
+2026-01-26 18:33:19,164 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in M3-8-H8-22六面螺母-1
+2026-01-26 18:33:19,164 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from M3-8-H8-22六面螺母-2
+2026-01-26 18:33:19,164 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-2
+2026-01-26 18:33:19,164 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in M3-8-H8-22六面螺母-2
+2026-01-26 18:33:19,165 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from M3-20-H8-40-1
+2026-01-26 18:33:19,165 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-20-H8-40-1
+2026-01-26 18:33:19,174 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in M3-20-H8-40-1
+2026-01-26 18:33:19,174 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from M3-8-H8-22六面螺母-4
+2026-01-26 18:33:19,175 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-4
+2026-01-26 18:33:19,175 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in M3-8-H8-22六面螺母-4
+2026-01-26 18:33:19,175 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 二级小臂转换-1
+2026-01-26 18:33:19,176 INFO  ExportHelperExtension.cs: 1136 - Found 30 in 二级小臂转换-1
+2026-01-26 18:33:19,184 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 二级小臂转换-1
+2026-01-26 18:33:19,185 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 二级小臂1-1
+2026-01-26 18:33:19,185 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 二级小臂1-1
+2026-01-26 18:33:19,194 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 二级小臂1-1
+2026-01-26 18:33:19,194 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from M3-8-H8-22六面螺母-12
+2026-01-26 18:33:19,195 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-12
+2026-01-26 18:33:19,195 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in M3-8-H8-22六面螺母-12
+2026-01-26 18:33:19,195 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from M3-20-H8-40-7
+2026-01-26 18:33:19,195 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-20-H8-40-7
+2026-01-26 18:33:19,196 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in M3-20-H8-40-7
+2026-01-26 18:33:19,196 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from M3-20-H8-40-9
+2026-01-26 18:33:19,196 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-20-H8-40-9
+2026-01-26 18:33:19,196 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in M3-20-H8-40-9
+2026-01-26 18:33:19,197 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 大臂盖板1-2
+2026-01-26 18:33:19,197 INFO  ExportHelperExtension.cs: 1136 - Found 30 in 大臂盖板1-2
+2026-01-26 18:33:19,206 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 大臂盖板1-2
+2026-01-26 18:33:19,206 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from M3-8-H8-22六面螺母-14
+2026-01-26 18:33:19,206 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-14
+2026-01-26 18:33:19,208 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in M3-8-H8-22六面螺母-14
+2026-01-26 18:33:19,208 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from M3-20-H8-40-5
+2026-01-26 18:33:19,208 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-20-H8-40-5
+2026-01-26 18:33:19,208 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in M3-20-H8-40-5
+2026-01-26 18:33:19,208 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from M3-8-H8-22六面螺母-9
+2026-01-26 18:33:19,209 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-9
+2026-01-26 18:33:19,209 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in M3-8-H8-22六面螺母-9
+2026-01-26 18:33:19,209 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from M3-20-H8-40-3
+2026-01-26 18:33:19,209 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-20-H8-40-3
+2026-01-26 18:33:19,209 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in M3-20-H8-40-3
+2026-01-26 18:33:19,210 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from M3-20-H8-40-6
+2026-01-26 18:33:19,210 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-20-H8-40-6
+2026-01-26 18:33:19,210 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in M3-20-H8-40-6
+2026-01-26 18:33:19,210 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 二级小臂2-1
+2026-01-26 18:33:19,211 INFO  ExportHelperExtension.cs: 1136 - Found 30 in 二级小臂2-1
+2026-01-26 18:33:19,220 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 二级小臂2-1
+2026-01-26 18:33:19,220 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from M3-8-H8-22六面螺母-11
+2026-01-26 18:33:19,220 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-11
+2026-01-26 18:33:19,220 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in M3-8-H8-22六面螺母-11
+2026-01-26 18:33:19,221 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from M3-8-H8-22六面螺母-10
+2026-01-26 18:33:19,221 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-10
+2026-01-26 18:33:19,221 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in M3-8-H8-22六面螺母-10
+2026-01-26 18:33:19,221 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from M3-20-H8-40-4
+2026-01-26 18:33:19,221 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-20-H8-40-4
+2026-01-26 18:33:19,222 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in M3-20-H8-40-4
+2026-01-26 18:33:19,222 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 大臂盖板1-1
+2026-01-26 18:33:19,222 INFO  ExportHelperExtension.cs: 1136 - Found 30 in 大臂盖板1-1
+2026-01-26 18:33:19,222 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 大臂盖板1-1
+2026-01-26 18:33:19,222 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from M3-20-H8-40-10
+2026-01-26 18:33:19,223 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-20-H8-40-10
+2026-01-26 18:33:19,223 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in M3-20-H8-40-10
+2026-01-26 18:33:19,223 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from M3-8-H8-22六面螺母-13
+2026-01-26 18:33:19,223 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-13
+2026-01-26 18:33:19,223 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in M3-8-H8-22六面螺母-13
+2026-01-26 18:33:19,224 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 大臂盖板2-1
+2026-01-26 18:33:19,225 INFO  ExportHelperExtension.cs: 1136 - Found 30 in 大臂盖板2-1
+2026-01-26 18:33:19,233 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 大臂盖板2-1
+2026-01-26 18:33:19,233 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from M3-8-H8-22六面螺母-25
+2026-01-26 18:33:19,234 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-25
+2026-01-26 18:33:19,234 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in M3-8-H8-22六面螺母-25
+2026-01-26 18:33:19,234 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from M3-8-H8-22六面螺母-20
+2026-01-26 18:33:19,234 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-20
+2026-01-26 18:33:19,234 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in M3-8-H8-22六面螺母-20
+2026-01-26 18:33:19,235 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from M3-8-H8-22六面螺母-21
+2026-01-26 18:33:19,235 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-21
+2026-01-26 18:33:19,235 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in M3-8-H8-22六面螺母-21
+2026-01-26 18:33:19,235 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from M3-8-H8-22六面螺母-16
+2026-01-26 18:33:19,235 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-16
+2026-01-26 18:33:19,236 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in M3-8-H8-22六面螺母-16
+2026-01-26 18:33:19,236 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from M3-8-H8-22六面螺母-23
+2026-01-26 18:33:19,236 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-23
+2026-01-26 18:33:19,236 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in M3-8-H8-22六面螺母-23
+2026-01-26 18:33:19,236 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from M3-8-H8-22六面螺母-24
+2026-01-26 18:33:19,237 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-24
+2026-01-26 18:33:19,237 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in M3-8-H8-22六面螺母-24
+2026-01-26 18:33:19,237 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from M3-8-H8-22六面螺母-17
+2026-01-26 18:33:19,237 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-17
+2026-01-26 18:33:19,237 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in M3-8-H8-22六面螺母-17
+2026-01-26 18:33:19,237 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from M3-8-H8-22六面螺母-18
+2026-01-26 18:33:19,238 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-18
+2026-01-26 18:33:19,238 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in M3-8-H8-22六面螺母-18
+2026-01-26 18:33:19,238 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from M3-8-H8-22六面螺母-19
+2026-01-26 18:33:19,238 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-19
+2026-01-26 18:33:19,238 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in M3-8-H8-22六面螺母-19
+2026-01-26 18:33:19,239 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 小臂盖板1-1
+2026-01-26 18:33:19,239 INFO  ExportHelperExtension.cs: 1136 - Found 30 in 小臂盖板1-1
+2026-01-26 18:33:19,249 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 小臂盖板1-1
+2026-01-26 18:33:19,249 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from M3-8-H8-22六面螺母-15
+2026-01-26 18:33:19,249 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-15
+2026-01-26 18:33:19,249 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in M3-8-H8-22六面螺母-15
+2026-01-26 18:33:19,249 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from M3-8-H8-22六面螺母-22
+2026-01-26 18:33:19,250 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-22
+2026-01-26 18:33:19,250 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in M3-8-H8-22六面螺母-22
+2026-01-26 18:33:19,250 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from M3-8-H8-22六面螺母-26
+2026-01-26 18:33:19,250 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-26
+2026-01-26 18:33:19,250 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in M3-8-H8-22六面螺母-26
+2026-01-26 18:33:19,251 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from M3-8-H8-22六面螺母-28
+2026-01-26 18:33:19,251 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-28
+2026-01-26 18:33:19,251 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in M3-8-H8-22六面螺母-28
+2026-01-26 18:33:19,252 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 大yaw下固定-1
+2026-01-26 18:33:19,252 INFO  ExportHelperExtension.cs: 1136 - Found 30 in 大yaw下固定-1
+2026-01-26 18:33:19,261 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 大yaw下固定-1
+2026-01-26 18:33:19,262 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 大yaw上固定-1
+2026-01-26 18:33:19,262 INFO  ExportHelperExtension.cs: 1136 - Found 31 in 大yaw上固定-1
+2026-01-26 18:33:19,272 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 大yaw上固定-1
+2026-01-26 18:33:19,272 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from M3-8-H8-22六面螺母-27
+2026-01-26 18:33:19,273 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-27
+2026-01-26 18:33:19,273 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in M3-8-H8-22六面螺母-27
+2026-01-26 18:33:19,273 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from M3-8-H8-22六面螺母-31
+2026-01-26 18:33:19,300 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-31
+2026-01-26 18:33:19,309 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in M3-8-H8-22六面螺母-31
+2026-01-26 18:33:19,309 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from M3-8-H8-22六面螺母-32
+2026-01-26 18:33:19,309 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-32
+2026-01-26 18:33:19,310 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in M3-8-H8-22六面螺母-32
+2026-01-26 18:33:19,310 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 二级小臂盖板-1
+2026-01-26 18:33:19,310 INFO  ExportHelperExtension.cs: 1136 - Found 30 in 二级小臂盖板-1
+2026-01-26 18:33:19,320 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 二级小臂盖板-1
+2026-01-26 18:33:19,321 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from M3-8-H8-22六面螺母-30
+2026-01-26 18:33:19,321 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-30
+2026-01-26 18:33:19,321 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in M3-8-H8-22六面螺母-30
+2026-01-26 18:33:19,321 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 二级小臂盖板-2
+2026-01-26 18:33:19,322 INFO  ExportHelperExtension.cs: 1136 - Found 30 in 二级小臂盖板-2
+2026-01-26 18:33:19,322 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 二级小臂盖板-2
+2026-01-26 18:33:19,322 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from M3-8-H8-22六面螺母-29
+2026-01-26 18:33:19,322 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-29
+2026-01-26 18:33:19,322 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in M3-8-H8-22六面螺母-29
+2026-01-26 18:33:19,323 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 大yaw外圈打印件-1
+2026-01-26 18:33:19,323 INFO  ExportHelperExtension.cs: 1136 - Found 33 in 大yaw外圈打印件-1
+2026-01-26 18:33:19,334 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 大yaw外圈打印件-1
+2026-01-26 18:33:19,334 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from M3-8-H8-22六面螺母-33
+2026-01-26 18:33:19,334 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-33
+2026-01-26 18:33:19,335 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in M3-8-H8-22六面螺母-33
+2026-01-26 18:33:19,335 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from M3-20-H8-40-13
+2026-01-26 18:33:19,335 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-20-H8-40-13
+2026-01-26 18:33:19,346 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in M3-20-H8-40-13
+2026-01-26 18:33:19,346 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from yaw上盖板-1
+2026-01-26 18:33:19,347 INFO  ExportHelperExtension.cs: 1136 - Found 29 in yaw上盖板-1
+2026-01-26 18:33:19,358 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in yaw上盖板-1
+2026-01-26 18:33:19,358 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from M3-20-H8-40-12
+2026-01-26 18:33:19,358 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-20-H8-40-12
+2026-01-26 18:33:19,359 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in M3-20-H8-40-12
+2026-01-26 18:33:19,359 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from M3-20-H8-40-14
+2026-01-26 18:33:19,359 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-20-H8-40-14
+2026-01-26 18:33:19,359 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in M3-20-H8-40-14
+2026-01-26 18:33:19,359 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from M3-20-H8-40-15
+2026-01-26 18:33:19,360 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-20-H8-40-15
+2026-01-26 18:33:19,360 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in M3-20-H8-40-15
+2026-01-26 18:33:19,360 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from YAW输出轴垫高-1
+2026-01-26 18:33:19,361 INFO  ExportHelperExtension.cs: 1136 - Found 29 in YAW输出轴垫高-1
+2026-01-26 18:33:19,372 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in YAW输出轴垫高-1
+2026-01-26 18:33:19,372 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 小臂盖板3-1
+2026-01-26 18:33:19,373 INFO  ExportHelperExtension.cs: 1136 - Found 30 in 小臂盖板3-1
+2026-01-26 18:33:19,384 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 小臂盖板3-1
+2026-01-26 18:33:19,384 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from yaw电机外裹-1
+2026-01-26 18:33:19,385 INFO  ExportHelperExtension.cs: 1136 - Found 43 in yaw电机外裹-1
+2026-01-26 18:33:19,400 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in yaw电机外裹-1
+2026-01-26 18:33:19,400 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 二关节限位-1
+2026-01-26 18:33:19,401 INFO  ExportHelperExtension.cs: 1136 - Found 30 in 二关节限位-1
+2026-01-26 18:33:19,410 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 二关节限位-1
+2026-01-26 18:33:19,410 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from r‘1机械臂连接底盘抬高铝管-1
+2026-01-26 18:33:19,411 INFO  ExportHelperExtension.cs: 1136 - Found 31 in r‘1机械臂连接底盘抬高铝管-1
+2026-01-26 18:33:19,421 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in r‘1机械臂连接底盘抬高铝管-1
+2026-01-26 18:33:19,421 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from r‘1机械臂连接底盘抬高铝管-4
+2026-01-26 18:33:19,421 INFO  ExportHelperExtension.cs: 1136 - Found 31 in r‘1机械臂连接底盘抬高铝管-4
+2026-01-26 18:33:19,422 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in r‘1机械臂连接底盘抬高铝管-4
+2026-01-26 18:33:19,422 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from yaw电机下盖板-1
+2026-01-26 18:33:19,422 INFO  ExportHelperExtension.cs: 1136 - Found 29 in yaw电机下盖板-1
+2026-01-26 18:33:19,431 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in yaw电机下盖板-1
+2026-01-26 18:33:19,431 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from r‘1机械臂连接底盘抬高铝管-2
+2026-01-26 18:33:19,432 INFO  ExportHelperExtension.cs: 1136 - Found 31 in r‘1机械臂连接底盘抬高铝管-2
+2026-01-26 18:33:19,432 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in r‘1机械臂连接底盘抬高铝管-2
+2026-01-26 18:33:19,432 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from r‘1机械臂连接底盘 连接件1-1
+2026-01-26 18:33:19,433 INFO  ExportHelperExtension.cs: 1136 - Found 30 in r‘1机械臂连接底盘 连接件1-1
+2026-01-26 18:33:19,433 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in r‘1机械臂连接底盘 连接件1-1
+2026-01-26 18:33:19,433 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 贺致博-1
+2026-01-26 18:33:19,434 INFO  ExportHelperExtension.cs: 1136 - Found 43 in 贺致博-1
+2026-01-26 18:33:19,447 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 贺致博-1
+2026-01-26 18:33:19,448 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from r‘1机械臂连接底盘纵铝管-2
+2026-01-26 18:33:19,448 INFO  ExportHelperExtension.cs: 1136 - Found 31 in r‘1机械臂连接底盘纵铝管-2
+2026-01-26 18:33:19,458 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in r‘1机械臂连接底盘纵铝管-2
+2026-01-26 18:33:19,458 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 连接大底板-1
+2026-01-26 18:33:19,459 INFO  ExportHelperExtension.cs: 1136 - Found 30 in 连接大底板-1
+2026-01-26 18:33:19,468 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 连接大底板-1
+2026-01-26 18:33:19,469 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from r‘1机械臂连接底盘纵铝管-1
+2026-01-26 18:33:19,469 INFO  ExportHelperExtension.cs: 1136 - Found 31 in r‘1机械臂连接底盘纵铝管-1
+2026-01-26 18:33:19,469 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in r‘1机械臂连接底盘纵铝管-1
+2026-01-26 18:33:19,470 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from r‘1机械臂连接底盘横铝管-1
+2026-01-26 18:33:19,470 INFO  ExportHelperExtension.cs: 1136 - Found 33 in r‘1机械臂连接底盘横铝管-1
+2026-01-26 18:33:19,480 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in r‘1机械臂连接底盘横铝管-1
+2026-01-26 18:33:19,480 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from M3-8-H8-22六面螺母-34
+2026-01-26 18:33:19,481 INFO  ExportHelperExtension.cs: 1136 - Found 29 in M3-8-H8-22六面螺母-34
+2026-01-26 18:33:19,481 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in M3-8-H8-22六面螺母-34
+2026-01-26 18:33:19,481 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from r‘1机械臂连接底盘横铝管-2
+2026-01-26 18:33:19,481 INFO  ExportHelperExtension.cs: 1136 - Found 33 in r‘1机械臂连接底盘横铝管-2
+2026-01-26 18:33:19,481 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in r‘1机械臂连接底盘横铝管-2
+2026-01-26 18:33:19,482 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from r‘1机械臂连接底盘抬高铝管-3
+2026-01-26 18:33:19,482 INFO  ExportHelperExtension.cs: 1136 - Found 31 in r‘1机械臂连接底盘抬高铝管-3
+2026-01-26 18:33:19,482 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in r‘1机械臂连接底盘抬高铝管-3
+2026-01-26 18:33:19,482 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from r‘1机械臂连接底盘 连接件1-2
+2026-01-26 18:33:19,482 INFO  ExportHelperExtension.cs: 1136 - Found 30 in r‘1机械臂连接底盘 连接件1-2
+2026-01-26 18:33:19,483 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in r‘1机械臂连接底盘 连接件1-2
+2026-01-26 18:33:19,483 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from r‘1机械臂连接底盘 连接件1-3
+2026-01-26 18:33:19,483 INFO  ExportHelperExtension.cs: 1136 - Found 30 in r‘1机械臂连接底盘 连接件1-3
+2026-01-26 18:33:19,483 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in r‘1机械臂连接底盘 连接件1-3
+2026-01-26 18:33:19,484 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from r‘1机械臂连接底盘 连接件1-4
+2026-01-26 18:33:19,484 INFO  ExportHelperExtension.cs: 1136 - Found 30 in r‘1机械臂连接底盘 连接件1-4
+2026-01-26 18:33:19,484 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in r‘1机械臂连接底盘 连接件1-4
+2026-01-26 18:33:19,484 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 末端_连电机铝件-1
+2026-01-26 18:33:19,485 INFO  ExportHelperExtension.cs: 1136 - Found 35 in 末端_连电机铝件-1
+2026-01-26 18:33:19,495 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 末端_连电机铝件-1
+2026-01-26 18:33:19,496 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 末端_吸盘座铝件-1
+2026-01-26 18:33:19,496 INFO  ExportHelperExtension.cs: 1136 - Found 33 in 末端_吸盘座铝件-1
+2026-01-26 18:33:19,506 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 末端_吸盘座铝件-1
+2026-01-26 18:33:19,506 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 末端_吸盘座打印件-1
+2026-01-26 18:33:19,507 INFO  ExportHelperExtension.cs: 1136 - Found 48 in 末端_吸盘座打印件-1
+2026-01-26 18:33:19,521 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 末端_吸盘座打印件-1
+2026-01-26 18:33:19,522 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 40- 60-5推力滚针-1
+2026-01-26 18:33:19,522 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 40- 60-5推力滚针-1
+2026-01-26 18:33:19,532 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 40- 60-5推力滚针-1
+2026-01-26 18:33:19,533 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 大臂输出轴垫片-1
+2026-01-26 18:33:19,533 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 大臂输出轴垫片-1
+2026-01-26 18:33:19,542 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 大臂输出轴垫片-1
+2026-01-26 18:33:19,543 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 6816zz-1
+2026-01-26 18:33:19,543 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 6816zz-1
+2026-01-26 18:33:19,552 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 6816zz-1
+2026-01-26 18:33:19,552 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 底8009固定前板-1
+2026-01-26 18:33:19,553 INFO  ExportHelperExtension.cs: 1136 - Found 31 in 底8009固定前板-1
+2026-01-26 18:33:19,562 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 底8009固定前板-1
+2026-01-26 18:33:19,562 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 大臂输出轴侧-1
+2026-01-26 18:33:19,562 INFO  ExportHelperExtension.cs: 1136 - Found 30 in 大臂输出轴侧-1
+2026-01-26 18:33:19,572 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 大臂输出轴侧-1
+2026-01-26 18:33:19,572 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 8009-RAU_5005_-1
+2026-01-26 18:33:19,573 INFO  ExportHelperExtension.cs: 1136 - Found 24 in 8009-RAU_5005_-1
+2026-01-26 18:33:19,580 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 8009-RAU_5005_-1
+2026-01-26 18:33:19,580 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 总承重轴承外圈固定-1
+2026-01-26 18:33:19,581 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 总承重轴承外圈固定-1
+2026-01-26 18:33:19,590 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 总承重轴承外圈固定-1
+2026-01-26 18:33:19,591 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 4-8-50铝柱-7
+2026-01-26 18:33:19,591 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 4-8-50铝柱-7
+2026-01-26 18:33:19,600 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 4-8-50铝柱-7
+2026-01-26 18:33:19,600 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 4-8-50铝柱-1
+2026-01-26 18:33:19,601 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 4-8-50铝柱-1
+2026-01-26 18:33:19,601 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 4-8-50铝柱-1
+2026-01-26 18:33:19,601 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 大臂承重轴侧-1
+2026-01-26 18:33:19,601 INFO  ExportHelperExtension.cs: 1136 - Found 30 in 大臂承重轴侧-1
+2026-01-26 18:33:19,610 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 大臂承重轴侧-1
+2026-01-26 18:33:19,611 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 4-8-50铝柱-2
+2026-01-26 18:33:19,611 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 4-8-50铝柱-2
+2026-01-26 18:33:19,611 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 4-8-50铝柱-2
+2026-01-26 18:33:19,612 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 4-8-50铝柱-3
+2026-01-26 18:33:19,612 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 4-8-50铝柱-3
+2026-01-26 18:33:19,612 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 4-8-50铝柱-3
+2026-01-26 18:33:19,612 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 4-8-50铝柱-4
+2026-01-26 18:33:19,612 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 4-8-50铝柱-4
+2026-01-26 18:33:19,613 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 4-8-50铝柱-4
+2026-01-26 18:33:19,613 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 4-8-50铝柱-5
+2026-01-26 18:33:19,613 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 4-8-50铝柱-5
+2026-01-26 18:33:19,613 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 4-8-50铝柱-5
+2026-01-26 18:33:19,614 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 35-44-5薄壁-1
+2026-01-26 18:33:19,614 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 35-44-5薄壁-1
+2026-01-26 18:33:19,623 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 35-44-5薄壁-1
+2026-01-26 18:33:19,624 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 总承重轴中板-1
+2026-01-26 18:33:19,624 INFO  ExportHelperExtension.cs: 1136 - Found 31 in 总承重轴中板-1
+2026-01-26 18:33:19,635 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 总承重轴中板-1
+2026-01-26 18:33:19,635 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 4-8-50铝柱-6
+2026-01-26 18:33:19,635 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 4-8-50铝柱-6
+2026-01-26 18:33:19,636 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 4-8-50铝柱-6
+2026-01-26 18:33:19,636 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 大臂总承重轴-1
+2026-01-26 18:33:19,636 INFO  ExportHelperExtension.cs: 1136 - Found 33 in 大臂总承重轴-1
+2026-01-26 18:33:19,648 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 大臂总承重轴-1
+2026-01-26 18:33:19,674 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 总承重轴承内圈固定-1
+2026-01-26 18:33:19,674 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 总承重轴承内圈固定-1
+2026-01-26 18:33:19,683 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 总承重轴承内圈固定-1
+2026-01-26 18:33:19,684 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 总承重轴承外圈固定-2
+2026-01-26 18:33:19,684 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 总承重轴承外圈固定-2
+2026-01-26 18:33:19,693 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 总承重轴承外圈固定-2
+2026-01-26 18:33:19,693 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 4-8-50铝柱-8
+2026-01-26 18:33:19,695 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 4-8-50铝柱-8
+2026-01-26 18:33:19,704 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 4-8-50铝柱-8
+2026-01-26 18:33:19,704 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 35-44-5薄壁-2
+2026-01-26 18:33:19,705 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 35-44-5薄壁-2
+2026-01-26 18:33:19,714 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 35-44-5薄壁-2
+2026-01-26 18:33:19,714 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 4-8-50铝柱-9
+2026-01-26 18:33:19,714 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 4-8-50铝柱-9
+2026-01-26 18:33:19,714 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 4-8-50铝柱-9
+2026-01-26 18:33:19,715 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 4-8-50铝柱-10
+2026-01-26 18:33:19,715 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 4-8-50铝柱-10
+2026-01-26 18:33:19,715 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 4-8-50铝柱-10
+2026-01-26 18:33:19,715 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 总承重轴承外圈固定-4
+2026-01-26 18:33:19,715 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 总承重轴承外圈固定-4
+2026-01-26 18:33:19,716 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 总承重轴承外圈固定-4
+2026-01-26 18:33:19,716 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 35-44-5薄壁-3
+2026-01-26 18:33:19,716 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 35-44-5薄壁-3
+2026-01-26 18:33:19,716 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 35-44-5薄壁-3
+2026-01-26 18:33:19,716 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 4-8-50铝柱-11
+2026-01-26 18:33:19,717 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 4-8-50铝柱-11
+2026-01-26 18:33:19,717 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 4-8-50铝柱-11
+2026-01-26 18:33:19,717 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from dm_4340__-2
+2026-01-26 18:33:19,718 INFO  ExportHelperExtension.cs: 1136 - Found 24 in dm_4340__-2
+2026-01-26 18:33:19,725 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in dm_4340__-2
+2026-01-26 18:33:19,725 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 4-8-50铝柱-12
+2026-01-26 18:33:19,725 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 4-8-50铝柱-12
+2026-01-26 18:33:19,726 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 4-8-50铝柱-12
+2026-01-26 18:33:19,726 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 小臂承重轴-1
+2026-01-26 18:33:19,727 INFO  ExportHelperExtension.cs: 1136 - Found 33 in 小臂承重轴-1
+2026-01-26 18:33:19,737 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 小臂承重轴-1
+2026-01-26 18:33:19,737 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 连杆小臂1-1
+2026-01-26 18:33:19,738 INFO  ExportHelperExtension.cs: 1136 - Found 30 in 连杆小臂1-1
+2026-01-26 18:33:19,747 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 连杆小臂1-1
+2026-01-26 18:33:19,748 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 总承重轴承内圈固定-3
+2026-01-26 18:33:19,748 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 总承重轴承内圈固定-3
+2026-01-26 18:33:19,748 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 总承重轴承内圈固定-3
+2026-01-26 18:33:19,748 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 总承重轴承内圈固定-2
+2026-01-26 18:33:19,749 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 总承重轴承内圈固定-2
+2026-01-26 18:33:19,749 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 总承重轴承内圈固定-2
+2026-01-26 18:33:19,749 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 总承重轴承外圈固定-3
+2026-01-26 18:33:19,749 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 总承重轴承外圈固定-3
+2026-01-26 18:33:19,749 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 总承重轴承外圈固定-3
+2026-01-26 18:33:19,750 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 小臂承重轴-2
+2026-01-26 18:33:19,750 INFO  ExportHelperExtension.cs: 1136 - Found 33 in 小臂承重轴-2
+2026-01-26 18:33:19,750 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 小臂承重轴-2
+2026-01-26 18:33:19,750 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 连杆小臂2-1
+2026-01-26 18:33:19,751 INFO  ExportHelperExtension.cs: 1136 - Found 30 in 连杆小臂2-1
+2026-01-26 18:33:19,761 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 连杆小臂2-1
+2026-01-26 18:33:19,761 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 总承重轴承外圈固定-5
+2026-01-26 18:33:19,761 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 总承重轴承外圈固定-5
+2026-01-26 18:33:19,762 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 总承重轴承外圈固定-5
+2026-01-26 18:33:19,762 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 连杆主动-1
+2026-01-26 18:33:19,762 INFO  ExportHelperExtension.cs: 1136 - Found 29 in 连杆主动-1
+2026-01-26 18:33:19,772 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 连杆主动-1
+2026-01-26 18:33:19,772 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from 8-12-3.5法兰轴承-3
+2026-01-26 18:33:19,772 INFO  ExportHelperExtension.cs: 1136 - Found 31 in 8-12-3.5法兰轴承-3
+2026-01-26 18:33:19,773 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in 8-12-3.5法兰轴承-3
+2026-01-26 18:33:20,024 INFO  SwAddin.cs: 339 - Loading config tree
+2026-01-26 18:33:20,028 INFO  ExportPropertyManagerExtension.cs: 520 - Starting new configuration
+2026-01-26 18:33:20,031 INFO  SwAddin.cs: 344 - Showing property manager
+2026-01-26 18:33:23,930 INFO  ExportPropertyManager.cs: 416 - Configuration canceled
+2026-01-26 18:33:23,962 INFO  ExportPropertyManager.cs: 1142 - AfterClose called. This method no longer throws an Exception. It just silently does nothing. Ok, except for this logging message
+2026-01-26 18:34:34,327 INFO  SwAddin.cs: 282 - Removing assembly export from file menu
+2026-01-26 18:34:34,327 INFO  SwAddin.cs: 284 - Removing part export from file menu

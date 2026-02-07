@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="r1_robotic_arm">
+
+    <xacro:include filename="r1_robotic_arm.urdf.xacro" />
+    <xacro:include filename="ros2_control_r1_robotic_arm.xacro" />
+
+</robot>
